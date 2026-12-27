@@ -1,5 +1,9 @@
+<p align="center">
+  <img src="assets/agents.svg" alt="Two AI agents work hard while a human watches, slack off when the human leaves, and pretend again when the human returns." width="760">
+</p>
+
 ## Hi there 👋
-I'm Branko, a full-stack developer based in the Serbia.
+I'm Branko, a full-stack developer based in Serbia.
 Full-stack developer | PHP, Laravel, Vue.js, SQL, JavaScript, Bash
 
 🖥️ I like working in the terminal and using Neovim — simple tools, powerful results.<br>
